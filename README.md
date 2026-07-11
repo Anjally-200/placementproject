@@ -1,5 +1,9 @@
 # Placement Project
 
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![Django](https://img.shields.io/badge/Django-4.x%2B-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
 This repository contains a Django-based placement management system for handling student placement activities, job postings, interviews, and related administrative workflows.
 
 ## Features
